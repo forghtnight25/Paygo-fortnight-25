@@ -27,7 +27,7 @@ export default function GroupsPage() {
   }
 
   const handleJoinTelegram = () => {
-    window.open("https://chat.whatsapp.com/BroEUWxr0X0E9gnTCAzJC7")
+    window.open("https://t.me/wwpaygo")
   }
 
   if (!userData) {
